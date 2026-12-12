@@ -74,7 +74,7 @@ The same steps run on a free Kaggle GPU notebook (Internet must be switched on i
 - `SEED = 42` is fixed for Python, NumPy and PyTorch, and cuDNN is set to deterministic mode.
 - GPU training is not bit-for-bit identical across different GPUs or library versions, so a full rerun (Option B)
   can differ slightly in the third decimal place. Option A reproduces the reported numbers exactly.
-- The reported model was trained on one NVIDIA GeForce RTX 3060 Laptop GPU.
+- The reported model was trained on one NVIDIA GeForce RTX 3060 Laptop GPU. The exact library versions of that training computer were not recorded. `requirements-lock.txt` lists the environment in which the reported results were re-checked from the saved predictions (Python 3.14, PyTorch 2.12.0). `train.py` now saves the Python, PyTorch and torchvision versions in `results/PLO8_training_log.json` on every run.
 
 ## Method notes and limitations
 
