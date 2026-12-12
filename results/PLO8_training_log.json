@@ -1,0 +1,97 @@
+{
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "seed": 42,
+  "architecture": "DenseNet-121 (ImageNet-1K pretrained, Dropout=0.2)",
+  "img_size": 224,
+  "batch_size": 32,
+  "optimizer": "AdamW(lr=0.00015, weight_decay=0.0001)",
+  "scheduler": "CosineAnnealingLR(T_max=12)",
+  "pos_weight": {
+    "Consolidation_Pneumonia": 4.690000057220459,
+    "Effusion": 3.5480000972747803,
+    "Nodule_Mass": 3.7139999866485596
+  },
+  "best_epoch": 3,
+  "best_val_macro_auroc": 0.734,
+  "training_seconds": 1293.2,
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.00014746147405853558,
+      "train_loss": 0.5654,
+      "val_macro_auroc": 0.7034,
+      "val_auroc_per_class": {
+        "Consolidation_Pneumonia": 0.6792,
+        "Effusion": 0.8265,
+        "Nodule_Mass": 0.6045
+      }
+    },
+    {
+      "epoch": 2,
+      "lr": 0.0001400188925819407,
+      "train_loss": 0.5156,
+      "val_macro_auroc": 0.7265,
+      "val_auroc_per_class": {
+        "Consolidation_Pneumonia": 0.685,
+        "Effusion": 0.8495,
+        "Nodule_Mass": 0.645
+      }
+    },
+    {
+      "epoch": 3,
+      "lr": 0.0001281794551983978,
+      "train_loss": 0.4855,
+      "val_macro_auroc": 0.734,
+      "val_auroc_per_class": {
+        "Consolidation_Pneumonia": 0.6936,
+        "Effusion": 0.8414,
+        "Nodule_Mass": 0.667
+      }
+    },
+    {
+      "epoch": 4,
+      "lr": 0.00011275000000000002,
+      "train_loss": 0.4405,
+      "val_macro_auroc": 0.7252,
+      "val_auroc_per_class": {
+        "Consolidation_Pneumonia": 0.6641,
+        "Effusion": 0.8189,
+        "Nodule_Mass": 0.6928
+      }
+    },
+    {
+      "epoch": 5,
+      "lr": 9.478201886013782e-05,
+      "train_loss": 0.3934,
+      "val_macro_auroc": 0.6963,
+      "val_auroc_per_class": {
+        "Consolidation_Pneumonia": 0.5928,
+        "Effusion": 0.8686,
+        "Nodule_Mass": 0.6275
+      }
+    },
+    {
+      "epoch": 6,
+      "lr": 7.550000000000002e-05,
+      "train_loss": 0.3311,
+      "val_macro_auroc": 0.7117,
+      "val_auroc_per_class": {
+        "Consolidation_Pneumonia": 0.6509,
+        "Effusion": 0.8533,
+        "Nodule_Mass": 0.6309
+      }
+    },
+    {
+      "epoch": 7,
+      "lr": 5.621798113986223e-05,
+      "train_loss": 0.2711,
+      "val_macro_auroc": 0.71,
+      "val_auroc_per_class": {
+        "Consolidation_Pneumonia": 0.6033,
+        "Effusion": 0.8601,
+        "Nodule_Mass": 0.6666
+      }
+    }
+  ]
+}

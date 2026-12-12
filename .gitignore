@@ -1,0 +1,7 @@
+# Downloaded and processed images are large and can be re-created with download_shards.py + data_prep.py
+data_cache/
+dataset_sample/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/

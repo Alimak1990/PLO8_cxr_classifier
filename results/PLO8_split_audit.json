@@ -1,0 +1,65 @@
+{
+  "dataset": "NIH ChestX-ray14 (Wang et al., CVPR 2017; timm/nih-chest-xray-14 Parquet shards 0000-0002)",
+  "license": "CC0 1.0 Public Domain (NIH Clinical Center)",
+  "seed": 42,
+  "total_images": 8112,
+  "total_unique_patients": 2477,
+  "patient_overlap_train_val": 0,
+  "patient_overlap_train_test": 0,
+  "patient_overlap_val_test": 0,
+  "view_position_counts": {
+    "PA": 5772,
+    "AP": 2340
+  },
+  "sex_counts": {
+    "M": 4375,
+    "F": 3737
+  },
+  "splits": {
+    "train": {
+      "images": 5680,
+      "unique_patients": 1739,
+      "ap_fraction": 0.2864,
+      "class_positives": {
+        "Consolidation_Pneumonia": 247,
+        "Effusion": 418,
+        "Nodule_Mass": 384
+      },
+      "class_prevalence": {
+        "Consolidation_Pneumonia": 0.0435,
+        "Effusion": 0.0736,
+        "Nodule_Mass": 0.0676
+      }
+    },
+    "val": {
+      "images": 1216,
+      "unique_patients": 371,
+      "ap_fraction": 0.2895,
+      "class_positives": {
+        "Consolidation_Pneumonia": 54,
+        "Effusion": 90,
+        "Nodule_Mass": 82
+      },
+      "class_prevalence": {
+        "Consolidation_Pneumonia": 0.0444,
+        "Effusion": 0.074,
+        "Nodule_Mass": 0.0674
+      }
+    },
+    "test": {
+      "images": 1216,
+      "unique_patients": 367,
+      "ap_fraction": 0.2969,
+      "class_positives": {
+        "Consolidation_Pneumonia": 56,
+        "Effusion": 89,
+        "Nodule_Mass": 84
+      },
+      "class_prevalence": {
+        "Consolidation_Pneumonia": 0.0461,
+        "Effusion": 0.0732,
+        "Nodule_Mass": 0.0691
+      }
+    }
+  }
+}

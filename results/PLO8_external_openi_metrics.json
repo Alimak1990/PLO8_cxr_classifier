@@ -1,0 +1,50 @@
+{
+  "dataset": "Indiana University Open-I Chest X-ray Collection (Demner-Fushman et al., JAMIA 2016; ykumards/open-i shard 0000)",
+  "license": "NLM Open-Access Research Collection (CC BY-NC-ND 4.0 / Public Research Use)",
+  "n_unique_patients": 745,
+  "per_class": {
+    "Consolidation_Pneumonia": {
+      "positives": 37,
+      "prevalence": 0.0497,
+      "external_auroc": 0.8116,
+      "external_auroc_ci95": [
+        0.7337,
+        0.8772
+      ],
+      "external_prauc": 0.26,
+      "nih_frozen_threshold": 0.1009,
+      "external_sensitivity": 0.6757,
+      "external_specificity": 0.8051,
+      "delta_auroc_vs_nih": 0.1303
+    },
+    "Effusion": {
+      "positives": 33,
+      "prevalence": 0.0443,
+      "external_auroc": 0.8718,
+      "external_auroc_ci95": [
+        0.7932,
+        0.9361
+      ],
+      "external_prauc": 0.4454,
+      "nih_frozen_threshold": 0.1924,
+      "external_sensitivity": 0.7273,
+      "external_specificity": 0.8244,
+      "delta_auroc_vs_nih": 0.065
+    },
+    "Nodule_Mass": {
+      "positives": 102,
+      "prevalence": 0.1369,
+      "external_auroc": 0.5289,
+      "external_auroc_ci95": [
+        0.4678,
+        0.5859
+      ],
+      "external_prauc": 0.1537,
+      "nih_frozen_threshold": 0.1476,
+      "external_sensitivity": 0.402,
+      "external_specificity": 0.6376,
+      "delta_auroc_vs_nih": -0.0838
+    }
+  },
+  "macro_external_auroc": 0.7375
+}

@@ -1,0 +1,418 @@
+{
+  "n_val": 1216,
+  "n_val_patients": 371,
+  "n_test": 1216,
+  "n_test_patients": 367,
+  "per_class": {
+    "Consolidation_Pneumonia": {
+      "test_positives": 56,
+      "test_prevalence": 0.0461,
+      "val_auroc": 0.6936,
+      "val_youden_threshold": 0.1009,
+      "val_sensitivity_at_thr": 0.7963,
+      "val_specificity_at_thr": 0.5654,
+      "test_auroc": 0.6813,
+      "test_auroc_ci95_bootstrap": [
+        0.6041,
+        0.752
+      ],
+      "test_auroc_ci95_delong": [
+        0.6071,
+        0.7554
+      ],
+      "test_prauc": 0.1048,
+      "test_prauc_ci95_bootstrap": [
+        0.0755,
+        0.1662
+      ],
+      "test_operating_point": {
+        "threshold": 0.1009,
+        "tp": 36,
+        "fp": 488,
+        "tn": 672,
+        "fn": 20,
+        "sensitivity": 0.6429,
+        "sensitivity_ci95": [
+          0.5119,
+          0.7554
+        ],
+        "specificity": 0.5793,
+        "specificity_ci95": [
+          0.5507,
+          0.6074
+        ],
+        "ppv": 0.0687,
+        "ppv_ci95": [
+          0.05,
+          0.0936
+        ],
+        "npv": 0.9711,
+        "npv_ci95": [
+          0.9558,
+          0.9812
+        ],
+        "f1": 0.1241
+      }
+    },
+    "Effusion": {
+      "test_positives": 89,
+      "test_prevalence": 0.0732,
+      "val_auroc": 0.8414,
+      "val_youden_threshold": 0.1924,
+      "val_sensitivity_at_thr": 0.7889,
+      "val_specificity_at_thr": 0.7513,
+      "test_auroc": 0.8068,
+      "test_auroc_ci95_bootstrap": [
+        0.763,
+        0.8523
+      ],
+      "test_auroc_ci95_delong": [
+        0.7624,
+        0.8511
+      ],
+      "test_prauc": 0.2975,
+      "test_prauc_ci95_bootstrap": [
+        0.2274,
+        0.4007
+      ],
+      "test_operating_point": {
+        "threshold": 0.1924,
+        "tp": 57,
+        "fp": 260,
+        "tn": 867,
+        "fn": 32,
+        "sensitivity": 0.6404,
+        "sensitivity_ci95": [
+          0.5369,
+          0.7324
+        ],
+        "specificity": 0.7693,
+        "specificity_ci95": [
+          0.7438,
+          0.793
+        ],
+        "ppv": 0.1798,
+        "ppv_ci95": [
+          0.1414,
+          0.2258
+        ],
+        "npv": 0.9644,
+        "npv_ci95": [
+          0.9502,
+          0.9747
+        ],
+        "f1": 0.2808
+      }
+    },
+    "Nodule_Mass": {
+      "test_positives": 84,
+      "test_prevalence": 0.0691,
+      "val_auroc": 0.667,
+      "val_youden_threshold": 0.1476,
+      "val_sensitivity_at_thr": 0.7439,
+      "val_specificity_at_thr": 0.5829,
+      "test_auroc": 0.6127,
+      "test_auroc_ci95_bootstrap": [
+        0.5539,
+        0.6744
+      ],
+      "test_auroc_ci95_delong": [
+        0.5524,
+        0.6731
+      ],
+      "test_prauc": 0.1017,
+      "test_prauc_ci95_bootstrap": [
+        0.0817,
+        0.1483
+      ],
+      "test_operating_point": {
+        "threshold": 0.1476,
+        "tp": 45,
+        "fp": 409,
+        "tn": 723,
+        "fn": 39,
+        "sensitivity": 0.5357,
+        "sensitivity_ci95": [
+          0.4298,
+          0.6385
+        ],
+        "specificity": 0.6387,
+        "specificity_ci95": [
+          0.6103,
+          0.6662
+        ],
+        "ppv": 0.0991,
+        "ppv_ci95": [
+          0.0749,
+          0.1301
+        ],
+        "npv": 0.9488,
+        "npv_ci95": [
+          0.9308,
+          0.9623
+        ],
+        "f1": 0.1673
+      }
+    }
+  },
+  "subgroups": {
+    "View: Upright PA": {
+      "n_images": 855,
+      "n_patients": 345,
+      "classes": {
+        "Consolidation_Pneumonia": {
+          "positives": 23,
+          "auroc": 0.6275,
+          "auroc_ci95": [
+            0.5199,
+            0.735
+          ],
+          "sensitivity": 0.5217,
+          "specificity": 0.6526
+        },
+        "Effusion": {
+          "positives": 42,
+          "auroc": 0.8336,
+          "auroc_ci95": [
+            0.776,
+            0.8912
+          ],
+          "sensitivity": 0.619,
+          "specificity": 0.7921
+        },
+        "Nodule_Mass": {
+          "positives": 50,
+          "auroc": 0.6658,
+          "auroc_ci95": [
+            0.5944,
+            0.7371
+          ],
+          "sensitivity": 0.58,
+          "specificity": 0.6758
+        }
+      },
+      "macro_auroc": 0.709
+    },
+    "View: Portable/Supine AP": {
+      "n_images": 361,
+      "n_patients": 99,
+      "classes": {
+        "Consolidation_Pneumonia": {
+          "positives": 33,
+          "auroc": 0.6635,
+          "auroc_ci95": [
+            0.5582,
+            0.7689
+          ],
+          "sensitivity": 0.7273,
+          "specificity": 0.3963
+        },
+        "Effusion": {
+          "positives": 47,
+          "auroc": 0.7576,
+          "auroc_ci95": [
+            0.6846,
+            0.8306
+          ],
+          "sensitivity": 0.6596,
+          "specificity": 0.7102
+        },
+        "Nodule_Mass": {
+          "positives": 34,
+          "auroc": 0.5392,
+          "auroc_ci95": [
+            0.437,
+            0.6414
+          ],
+          "sensitivity": 0.4706,
+          "specificity": 0.5474
+        }
+      },
+      "macro_auroc": 0.6534
+    },
+    "Sex: Female": {
+      "n_images": 546,
+      "n_patients": 174,
+      "classes": {
+        "Consolidation_Pneumonia": {
+          "positives": 17,
+          "auroc": 0.646,
+          "auroc_ci95": [
+            0.5033,
+            0.7887
+          ],
+          "sensitivity": 0.7059,
+          "specificity": 0.4556
+        },
+        "Effusion": {
+          "positives": 38,
+          "auroc": 0.8626,
+          "auroc_ci95": [
+            0.8068,
+            0.9184
+          ],
+          "sensitivity": 0.8158,
+          "specificity": 0.7205
+        },
+        "Nodule_Mass": {
+          "positives": 35,
+          "auroc": 0.6118,
+          "auroc_ci95": [
+            0.5283,
+            0.6954
+          ],
+          "sensitivity": 0.5143,
+          "specificity": 0.6497
+        }
+      },
+      "macro_auroc": 0.7068
+    },
+    "Sex: Male": {
+      "n_images": 670,
+      "n_patients": 193,
+      "classes": {
+        "Consolidation_Pneumonia": {
+          "positives": 39,
+          "auroc": 0.7275,
+          "auroc_ci95": [
+            0.6448,
+            0.8102
+          ],
+          "sensitivity": 0.6154,
+          "specificity": 0.6846
+        },
+        "Effusion": {
+          "positives": 51,
+          "auroc": 0.785,
+          "auroc_ci95": [
+            0.7261,
+            0.844
+          ],
+          "sensitivity": 0.5098,
+          "specificity": 0.8094
+        },
+        "Nodule_Mass": {
+          "positives": 49,
+          "auroc": 0.6125,
+          "auroc_ci95": [
+            0.527,
+            0.6979
+          ],
+          "sensitivity": 0.551,
+          "specificity": 0.6296
+        }
+      },
+      "macro_auroc": 0.7083
+    },
+    "Age: <60 years": {
+      "n_images": 901,
+      "n_patients": 269,
+      "classes": {
+        "Consolidation_Pneumonia": {
+          "positives": 44,
+          "auroc": 0.7414,
+          "auroc_ci95": [
+            0.6665,
+            0.8163
+          ],
+          "sensitivity": 0.7273,
+          "specificity": 0.5904
+        },
+        "Effusion": {
+          "positives": 70,
+          "auroc": 0.82,
+          "auroc_ci95": [
+            0.7739,
+            0.8662
+          ],
+          "sensitivity": 0.5857,
+          "specificity": 0.8183
+        },
+        "Nodule_Mass": {
+          "positives": 57,
+          "auroc": 0.589,
+          "auroc_ci95": [
+            0.5111,
+            0.6669
+          ],
+          "sensitivity": 0.4737,
+          "specificity": 0.6398
+        }
+      },
+      "macro_auroc": 0.7168
+    },
+    "Age: >=60 years": {
+      "n_images": 315,
+      "n_patients": 117,
+      "classes": {
+        "Consolidation_Pneumonia": {
+          "positives": 12,
+          "auroc": 0.444,
+          "auroc_ci95": [
+            0.2795,
+            0.6086
+          ],
+          "sensitivity": 0.3333,
+          "specificity": 0.5512
+        },
+        "Effusion": {
+          "positives": 19,
+          "auroc": 0.8138,
+          "auroc_ci95": [
+            0.6989,
+            0.9288
+          ],
+          "sensitivity": 0.8421,
+          "specificity": 0.6318
+        },
+        "Nodule_Mass": {
+          "positives": 27,
+          "auroc": 0.6731,
+          "auroc_ci95": [
+            0.5842,
+            0.762
+          ],
+          "sensitivity": 0.6667,
+          "specificity": 0.6354
+        }
+      },
+      "macro_auroc": 0.6437
+    }
+  },
+  "macro_test_auroc": 0.7003,
+  "macro_test_prauc": 0.168,
+  "pa_vs_ap_difference": {
+    "Consolidation_Pneumonia": {
+      "pa_minus_ap": -0.036,
+      "ci95": [
+        -0.181,
+        0.117
+      ],
+      "ci_excludes_zero": false
+    },
+    "Effusion": {
+      "pa_minus_ap": 0.0761,
+      "ci95": [
+        -0.0161,
+        0.1665
+      ],
+      "ci_excludes_zero": false
+    },
+    "Nodule_Mass": {
+      "pa_minus_ap": 0.1265,
+      "ci95": [
+        0.0004,
+        0.2532
+      ],
+      "ci_excludes_zero": true
+    },
+    "macro": {
+      "pa_minus_ap": 0.0555,
+      "ci95": [
+        -0.0188,
+        0.1288
+      ],
+      "ci_excludes_zero": false
+    }
+  }
+}
