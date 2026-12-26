@@ -126,7 +126,7 @@ def main():
     # Summary audit JSON
     audit = {
         "dataset": "NIH ChestX-ray14 (Wang et al., CVPR 2017; timm/nih-chest-xray-14 Parquet shards 0000-0002)",
-        "license": "CC0 1.0 Public Domain (NIH Clinical Center)",
+        "license": "No restrictions on use; link NIH download site, cite Wang et al. CVPR 2017, acknowledge NIH Clinical Center",
         "seed": SEED,
         "total_images": int(len(df)),
         "total_unique_patients": int(df["patient_id"].nunique()),
