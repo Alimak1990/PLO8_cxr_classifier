@@ -1,6 +1,6 @@
 """
 PLO8: Patient-Level Leakage-Free Dataset Preparation
-Loads official NIH ChestX-ray14 Parquet shards (CC0 Public Domain; Wang et al., CVPR 2017)
+Loads NIH ChestX-ray14 Parquet shards from the Hugging Face mirror (NIH Clinical Center; Wang et al., CVPR 2017)
 and constructs a reproducible, strictly patient-disjoint Train / Validation / Test split
 (70% / 15% / 15%) for three clinically relevant thoracic findings:
   0. Consolidation_Pneumonia (Consolidation | Pneumonia)
