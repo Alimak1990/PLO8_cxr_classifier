@@ -52,7 +52,7 @@ PLO8_cxr_classifier/
 ## How to reproduce
 
 ### Option A – check the reported numbers in 1 minute (no GPU, no download)
-The trained model's predictions are saved in `results/`. This recomputes every metric, CI and figure from them:
+The trained model's predictions are saved in `results/`. From them, this recomputes every metric and confidence interval in the main results table, the ROC/confusion-matrix figure and the subgroup figure (the Grad-CAM and training-curve figures need Option B):
 ```bash
 pip install -r requirements.txt
 python evaluate.py
