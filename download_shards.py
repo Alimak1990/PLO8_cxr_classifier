@@ -2,7 +2,7 @@
 Reproducible Open-Source Dataset Downloader (PLO8)
 Downloads Parquet shards from Hugging Face mirrors via standard HTTPS (curl)
 with HF_HUB_DISABLE_XET=1 for universal Windows/firewall compatibility:
-  1. NIH ChestX-ray14 (Wang et al., CVPR 2017; NIH Clinical Center, via the timm/nih-chest-xray-14 mirror
+1. NIH ChestX-ray14 (Wang et al., CVPR 2017; NIH Clinical Center, via the timm/nih-chest-xray-14 mirror)
      - 3 train shards (~8,100 frontal CXRs across >2,000 unique patients, with Patient ID & View Position PA/AP)
   2. Indiana University Open-I Chest X-ray Collection (Demner-Fushman et al., JAMIA 2016; NLM Open Access via ykumards/open-i)
      - 1 shard (~770 frontal CXRs) for cross-dataset external validation.
