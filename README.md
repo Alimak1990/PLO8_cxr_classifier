@@ -45,7 +45,7 @@ PLO8_cxr_classifier/
 ├── checkpoints/densenet121_cxr_best.pt   # trained weights (best epoch)
 ├── results/             # all numbers (JSON/CSV), including saved predictions
 ├── figures/             # figures created by the scripts
-├── requirements.txt
+├── requirements.txt     # partial snapshot of library versions
 └── LICENSE (MIT)
 ```
 
@@ -68,7 +68,7 @@ python evaluate.py
 python gradcam.py
 python external_eval.py       # optional
 pip freeze > requirements-lock.txt # records the exact library versions you used
-├── requirements-lock.txt   # partial snapshot of library versions
+├── requirements-lock.txt  
 ```
 
 The same steps run on a free Kaggle GPU notebook (Internet must be switched on in the notebook settings).
