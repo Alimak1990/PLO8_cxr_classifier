@@ -1,6 +1,6 @@
 {
   "dataset": "NIH ChestX-ray14 (Wang et al., CVPR 2017; timm/nih-chest-xray-14 Parquet shards 0000-0002)",
-  "license": "CC0 1.0 Public Domain (NIH Clinical Center)",
+  "license": ""license": "No restrictions on use; link NIH download site, cite Wang et al. CVPR 2017, acknowledge NIH Clinical Center",
   "seed": 42,
   "total_images": 8112,
   "total_unique_patients": 2477,
