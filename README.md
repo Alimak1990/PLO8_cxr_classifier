@@ -24,9 +24,12 @@ Macro AUROC 0.700. Full numbers: `results/PLO8_metrics.json`.
 | NIH ChestX-ray14 (first 3 Parquet shards: 8,112 images, 2,477 patients) | Wang et al., CVPR 2017; Parquet mirror `timm/nih-chest-xray-14` on Hugging Face | Train / validation / test |
 | Indiana University Open-I (1 shard, 745 frontal exams) | Demner-Fushman et al., JAMIA 2016; mirror `ykumards/open-i` | Optional external test |
 
-Both datasets are public and de-identified and are used here only for non-commercial research and education,
-with the original papers cited. Check each dataset's page for its current terms before reuse. No hospital data are included.
+Both datasets are public and de-identified, and no hospital data are included. I confirm that I followed each dataset's terms:
 
+- **NIH ChestX-ray14:** the NIH places no restrictions on use, provided users link to the NIH download site (https://nihcc.app.box.com/v/ChestXray-NIHCC), cite Wang et al. (CVPR 2017) and acknowledge the NIH Clinical Center as the data provider. This repository does all three. Images were taken from the Hugging Face mirror `timm/nih-chest-xray-14`.
+- **Open-I (Indiana University):** used only for non-commercial research and education, with Demner-Fushman et al. (JAMIA 2016) cited. No Open-I images are stored in this repository.
+
+Acknowledgement: the NIH ChestX-ray14 data were provided by the NIH Clinical Center.
 ## Folder contents
 
 ```text
