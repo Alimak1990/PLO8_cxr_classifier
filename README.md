@@ -78,13 +78,13 @@ The same steps run on a free Kaggle GPU notebook (Internet must be switched on i
 - `SEED = 42` is fixed for Python, NumPy and PyTorch, and cuDNN is set to deterministic mode.
 - GPU training is not bit-for-bit identical across different GPUs or library versions, so a full rerun (Option B)
   can differ slightly in the third decimal place. Option A reproduces the reported numbers exactly.
-- The reported model was trained on one NVIDIA GeForce RTX 3060 Laptop GPU. The exact library versions of that training computer were not recorded. `requirements-lock.txt` lists the environment in which the reported results were re-checked from the saved predictions (Python 3.14, PyTorch 2.12.0). `train.py` now saves the Python, PyTorch and torchvision versions in `results/PLO8_training_log.json` on every run.
-
+- The reported model was trained on one NVIDIA GeForce RTX 3060 Laptop GPU. The exact library versions of that training computer were not recorded. `requirements-lock.txt` is a partial snapshot of the computer on which the reported numbers were re-checked from the saved predictions (Python 3.14, PyTorch 2.12.0); it does not list every library the scripts use, so install from `requirements.txt`. `train.py` now saves the Python, PyTorch and torchvision versions in `results/PLO8_training_log.json` on every run.
 ## Method notes and limitations
 
 - **Data subset:** only the first three Parquet shards were used (about 7% of NIH ChestX-ray14); they are not a random sample of the full dataset.
 - **Labels:** NIH labels were text-mined from radiology reports and contain errors; the test set uses these labels, not radiologist review.
 - **Grad-CAM cases:** for each case type, `gradcam.py` takes the most confident examples (highest probability for true and false positives, lowest for false negatives). They are illustrative, not random.
+- **Blank Grad-CAM maps:** the two false-negative cases (#9 and #10) show no heat map. Grad-CAM keeps only image regions that push the score for the finding up; in these two images no region did (predicted probabilities 0.04 and 0.01), so the map is empty. This is expected behaviour, not a bug.
 - **Open-I labels:** mapped by keyword from the MeSH/Problems fields (`map_openi_labels`): "granuloma" counts as Nodule/Mass, "infiltrate"/"airspace disease" as Consolidation/Pneumonia. External positives are few (37 / 33 / 102), so confidence intervals are wide.
 - **PA vs. AP:** `evaluate.py` reports a bootstrap 95% CI for the PA-minus-AP AUROC difference (`pa_vs_ap_difference` in `results/PLO8_metrics.json`). Only Nodule/Mass showed a difference whose CI excludes zero.
 
