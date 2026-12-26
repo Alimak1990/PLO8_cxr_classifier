@@ -67,7 +67,8 @@ python train.py               # about 20 min on an RTX 3060
 python evaluate.py
 python gradcam.py
 python external_eval.py       # optional
-pip freeze > requirements-lock.txt   # records the exact library versions you used
+pip freeze > requirements-lock.txt # records the exact library versions you used
+├── requirements-lock.txt   # partial snapshot of library versions
 ```
 
 The same steps run on a free Kaggle GPU notebook (Internet must be switched on in the notebook settings).
